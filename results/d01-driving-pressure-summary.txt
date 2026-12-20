@@ -1,0 +1,4 @@
+noncardiac+General 候选台=100268
+有效驱动压(PIP−PEEP≥3点)台=73270
+其中有静态Pplat−PEEP台=51765
+院内死亡=898

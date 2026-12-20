@@ -1,0 +1,19 @@
+# NEVER commit data or credentials
+pw.txt
+*.csv
+*.csv.gz
+*.tar
+*.tar.gz
+*.gz
+# 数据目录防护:用扩展名拒数据(上方)已足够；不再按目录名忽略，
+# 以免 Windows 大小写不敏感把代码目录 inspire//mover/ 误伤。
+EPIC_EMR/
+EPIC_patient*/
+*_flowsheets*
+intraop_map*
+*.ipynb_checkpoints
+__pycache__/
+*.pyc
+# figure outputs (regenerate from scripts)
+figures/
+*.tiff
